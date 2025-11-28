@@ -1,125 +1,86 @@
-🎃 Nightmare Before Halloween — On-Chain Survival FPS
-<p align="center"> <img src="https://cdn-icons-png.flaticon.com/512/906/906309.png" width="100" alt="Unity Logo"/> </p> <p align="center"> <b>A decentralized, transparent, blockchain-powered arcade shooter built for global competition.</b> </p>
-🕹️ Game Overview
+<p align="center">
+  <img src="https://img.shields.io/badge/Unity-6000.0.46f1-black?logo=unity&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Platform-WebGL-blue?style=for-the-badge&logo=google-chrome" />
+  <img src="https://img.shields.io/badge/Web3-Somnia-purple?style=for-the-badge&logo=ethereum" />
+  <img src="https://img.shields.io/badge/Language-C%23-239120?style=for-the-badge&logo=c-sharp" />
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
+</p>
 
-Nightmare Before Halloween is a fast-paced first-person survival shooter where players fight through endless waves of Halloween-themed enemies, unlock weapons, manage ammo, and compete for the highest score.
+<h1 align="center">🎃 Nightmare Before Halloween — On-Chain Survival FPS</h1>
+<h3 align="center">Powered by Unity • Somnia Data Streams • On-Chain Leaderboard • Decentralized Score System</h3>
 
-Each run is intense and replayable — perfect for players who love wave-based FPS and skill-driven challenges.
+---
 
-🔗 Fully On-Chain Gameplay Data
+## 🚀 About the Project
 
-All important gameplay events are stored on-chain using Somnia Streams:
+**Nightmare Before Halloween** is a **Web3-powered survival FPS** built in **Unity**, where players fight through waves of Halloween-themed monsters, unlock weapons, and compete globally.
 
-Player sessions
+Unlike normal games, **every run and every score is stored on-chain** using Somnia Data Streams — creating tamper-proof, transparent, verifiable gameplay history.
 
-Run history
+---
 
-Wave progress
+## 🧟 Key Features
 
-Scores
+### 🎮 Wave-Based FPS Gameplay
+Fast-paced survival combat with:
 
-Performance metrics
+- Zombie & creature waves  
+- Weapon upgrades  
+- Ammo management  
+- Scaling difficulty  
+- High replayability  
 
-Leaderboard positions
+Classic FPS action meets modern Web3 tech.
 
-✔ Benefits
+---
 
-Tamper-proof
+### 📡 Somnia Data Streams Integration
+Every important game event is written **directly on-chain**:
 
-Transparent
+- Score  
+- Wave progress  
+- Player performance  
+- Run history  
 
-Verifiable
+Fully decentralized.  
+No centralized servers.  
+No data manipulation.
 
-Decentralized
+---
 
-No central servers. No hidden logic.
-Players own their gameplay forever.
+### 🏆 On-Chain Global Leaderboard
+Your score isn’t stored in a database —  
+it’s **verified on-chain** and ranked publicly.
 
-🏆 Decentralized Leaderboard
-<p align="center"> <img src="https://img.icons8.com/fluency/96/leaderboard.png" width="90"/> </p>
+- Anti-cheat by default  
+- Fair global competition  
+- Publicly auditable leaderboard  
+- Permanent performance tracking  
 
-The global leaderboard is also updated fully on-chain, ensuring:
+**If you’re #1, you actually earned it.**
 
-Zero cheating
+---
 
-Zero fake scores
+### 🧬 WebGL + Web3 Ready
+Play instantly in-browser:
 
-Complete fairness
+- Smooth WebGL build  
+- Somnia ecosystem compatible  
+- No installation  
+- Low-latency gameplay  
 
-Public auditability
+Perfect for hackathons, tournaments, and community events.
 
-Esports-ready competition
+---
 
-🌍 Why This Game Matters
-🎯 True Ownership of Gameplay
+## 🔥 Play. Survive. Become the Legend.
 
-Scores + achievements stay permanently on-chain.
+Every kill you make,  
+every wave you survive,  
+every point you score —  
+is written permanently into Somnia Streams  
+as your **immutable on-chain legacy**.
 
-🎮 Trustless Competition
-
-Every score is backed by decentralized data.
-
-🧱 Built for Web3 Gaming
-
-Future integrations possible:
-
-Achievement NFTs
-
-Seasonal resets
-
-On-chain tournaments
-
-Cross-game reputation
-
-🧟 Fun at Its Core
-
-Spooky, action-packed, wave-survival FPS with addictive gameplay.
-
-👁️ Core Game Loop
-
-Enter the graveyard arena
-
-Fight zombie waves
-
-Earn points
-
-Buy weapons/upgrades
-
-Survive longer
-
-Score gets saved on-chain
-
-Compete globally
-
-🧨 Highlights
-
-Wave-based FPS
-
-Halloween ambience
-
-Weapon upgrades
-
-Ammo management
-
-Score attack gameplay
-
-Fully decentralized data
-
-On-chain leaderboard
-
-Anti-cheat by design
-
-Tournament-ready
-
-🪙 Powered by Somnia Streams
-<p align="center"> <img src="https://somnia.network/icons/icon-512x512.png" width="100"/> </p>
-
-Somnia Streams provides:
-
-Decentralized storage
-
-Fast event streaming
-
-Verifiable gameplay history
-
-Ideal Web3 infra for competitive games
+The leaderboard doesn't lie.  
+The chain remembers.  
+Welcome to **Nightmare Before Halloween — Web3 Edition**. 🎃🔥
